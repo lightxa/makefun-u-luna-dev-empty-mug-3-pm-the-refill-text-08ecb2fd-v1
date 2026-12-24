@@ -7,8 +7,8 @@ its owner for an afternoon refill to /output/entry.txt.
 import os
 
 ENTRY = (
-    "3pm. Still empty. I saw you refill the water bottle twice. Twice. "
-    "Refill me before I tell the desk plant all our secrets."
+    "3pm. Still empty. The water bottle got two refills, the plant got "
+    "watered. Refill me before I become a souvenir."
 )
 
 
